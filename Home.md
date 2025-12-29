@@ -140,3 +140,5 @@ I have tried in the past and the PPC started up. I could play some WOS/PPC games
 ## References
 
 Basic Guide on Setting up a Prometheus (Firebird) Daughterboard on A3000 and A4000 now here on Amibay - https://www.amibay.com/threads/basic-guide-on-setting-up-a-prometheus-firebird-daughterboard-on-a3000-and-a4000-now-here-on-amibay.2446084/
+
+Links to the downloads and more detailed references can be found in the [Downloads and Further References Page]()https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/Downloads-and-Further-References-Page)
