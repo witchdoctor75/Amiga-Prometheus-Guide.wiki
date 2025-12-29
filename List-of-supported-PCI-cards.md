@@ -1,3 +1,5 @@
+
+***
 # Supported PCI Cards and their use
 
 ## The cards that are used for this Wiki
@@ -123,11 +125,11 @@ With the Radeon you also need:
 * Radeon.card
 * Radeon monitor driver
 
-DO NOT USE Thor’s openpci68k from Aminet.
+**DO NOT USE Thor’s openpci68k from Aminet.**
 
-DO NOT USE Prometheus drivers that are in older P96 versions.
+**DO NOT USE Prometheus drivers that are in older P96 versions.**
 
-DO NOT USE the Voodoo, Radeon or S3ViRGE driver that are in newer P96 versions.
+**DO NOT USE the Voodoo, Radeon or S3ViRGE driver that are in newer P96 versions.**
 
 Best is to start with a clean AmigaOS 3.9 or 3.2.x install.
 
