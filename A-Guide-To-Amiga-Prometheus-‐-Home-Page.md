@@ -18,16 +18,11 @@ First please look at the section [List of Supported PCI cards](https://github.co
 * Prometheus Firestorm Daughterboard
 * AmigaOS 3.2.2 ROMs
 
-## Software Required
-
-Operating Systems tested on OS3.2.2.1 (and previously with similar software stack on OS 3.9 with 3.1.4 ROMs)
-
-
-**Guide to installation (Assuming hardware is properly installed)**
+## Software Installation Guide
 
 ### AmigaOS 3.2
 
-Start by installing Amiga OS 3.2 from its CD ROM
+Start by installing Amiga OS 3.2 from its CD ROM, then install the hotfixes. When this guide was developed OS3.2.2.1 was used. Other users have reported that OS 3.9 with 3.1.4 ROMs also work.
 
 
 ### MMU and Configuration
@@ -66,7 +61,7 @@ Open the OpenPCI archive and copy openpci.library into LIBS:
 ### Picasso96 
 Install Picasso96 software. Version 2.1b Is recommended but people had also success with rev E too.
 
-Select Cybervision 64/3D as the graphics card. This for both a Voodoo3 or Permedia2 card.
+Select Cybervision 64/3D as the graphics card. This holds for Voodoo3, Radeon or Permedia2 card.
 
 Unarchive the Prmlibs.lha file and copy over the Voodoo.chip and Prometheus.card files to LIBS:Picasso96. Copy over the Prometheus.library to LIBS:
 
