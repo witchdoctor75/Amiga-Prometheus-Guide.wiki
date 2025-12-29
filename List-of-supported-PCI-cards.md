@@ -102,14 +102,14 @@ You have the best chance if the card has a CREATIVE EMU10K1 chip.
 The following cards have been tested and working with Prometheus:
 
 * Apocalypse PrPMC8005E-1259
-* Ragnarok PrPMC8150-4371 ()
-* Sonnet Crescendo 7200 (This is the PCI CPU variant card, do not get confused with other bus versions that obviously should NOT be used on a PCI bus) 
+* Ragnarok PrPMC8150-4371
+* Sonnet Crescendo 7200
 
 The Apocalypse is an MPC7410 CPU clocked at 400-500 MHz with up to 512MB RAM and 1-2MB L2 Cache.\
 The Ragnarok is a board with 750fx CPU at 700-800 MHz (can be overclocked) with up to 512MB RAM and 512kB L2 Cache and\
-Sonnet Crescendo 7200 is an accelerator card for PowerMacs based on the 750 CPU clocked at 400-500 MHz with 3x RAM slot that can add up to 768MB of RAM.
+Sonnet Crescendo 7200 is an accelerator card for PowerMacs based on the 750 CPU clocked at 400-500 MHz with 3x RAM slot that can add up to 768MB of RAM. The Sonnet crescendo is a stand alone PCI card so it doesn't need a PCI carrier card. **Please be aware of the many variants with different Mac specific busses that obviously should not be attempted to be used on the Prometheus PCI bus!**
 
-Choosing the PPC card one needs to keep in mind that the Buster chip on your Amiga greatly limits the bus capabilities of the PPC cards.
+When choosing the PPC card one needs to keep in mind that the Buster chip on your Amiga greatly limits the bus capabilities of the PPC cards.
 
 Used for:
 * WarpOS and Warp3D with Voodoo3
