@@ -10,7 +10,7 @@
 * [Realtek RTL8139 NIC](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#rtl8139-nic)
 * [Realtek RTL8029 NIC](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#rtl8029-nic)
 * [SoundBlaster Live! CT478](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#soundblaster-live-ct4780)
-* [PCI PPC carrier with PrPMC8005E-1259 (Apocalypse) or PrPMC8150-4371 (Ragnarok) module](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#pci-ppc-with-apocalypse-or-ragnarok-module)
+* [PCI PPC carrier with PPC module](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#pci-ppc-carrier-with-ppc-module)
 
 There are more PCI cards that can be used but I don’t have them and therefore these are not discussed.
 * NEC USB
@@ -97,7 +97,19 @@ Uses:
 Please note! Not all SoundBlaster Live! cards work.
 You have the best chance if the card has a CREATIVE EMU10K1 chip.
 
-### PCI-PPC with Apocalypse or Ragnarok module
+### PCI-PPC Carrier with PPC module
+
+The following cards have been tested and working with Prometheus:
+
+* Apocalypse PrPMC8005E-1259
+* Ragnarok PrPMC8150-4371 ()
+* Sonnet Crescendo 7200 (This is the PCI CPU variant card, do not get confused with other bus versions that obviously should NOT be used on a PCI bus) 
+
+The Apocalypse is an MPC7410 CPU clocked at 400-500 MHz with up to 512MB RAM and 1-2MB L2 Cache.\
+The Ragnarok is a board with 750fx CPU at 700-800 MHz (can be overclocked) with up to 512MB RAM and 512kB L2 Cache and\
+Sonnet Crescendo 7200 is an accelerator card for PowerMacs based on the 750 CPU clocked at 400-500 MHz with 3x RAM slot that can add up to 768MB of RAM.
+
+Choosing the PPC card one needs to keep in mind that the Buster chip on your Amiga greatly limits the bus capabilities of the PPC cards.
 
 Used for:
 * WarpOS and Warp3D with Voodoo3
