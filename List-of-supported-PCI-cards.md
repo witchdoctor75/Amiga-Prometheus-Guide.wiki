@@ -34,8 +34,10 @@ Radeon monitor driver
 ## S3ViRGE
 -RTG
 -provide DMA memory for PCI cards that need DMA memory
-Uses: prometheus.library
-Prometheus.card
+
+Uses: 
+prometheus.library
+prometheus.card
 S3ViRGE.chip
 Prometheus monitor driver
 
