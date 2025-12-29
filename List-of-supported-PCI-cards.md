@@ -2,13 +2,13 @@
 
 ## The cards that are used for this Wiki
 
-* Voodoo3 3000
-* Radeon 9200/9250
-* S3ViRGE/DX 86C375
-* Realtek RTL8139 NIC
-* Realtek RTL8029 NIC
-* SoundBlaster LIVE! CT4780
-* PCI PPC carrier with PrPMC8005E-1259 (Apocalypse) module
+* [Voodoo3 3000](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#voodoo3-3000)
+* [Radeon 9200/9250](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#radeon)
+* [S3ViRGE/DX 86C375](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#S3ViRGE)
+* [Realtek RTL8139 NIC](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#rtl8139-nic)
+* [Realtek RTL8029 NIC](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#rtl8029-nic)
+* [SoundBlaster Live! CT478](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#soundblaster-live-ct4780)
+* [PCI PPC carrier with PrPMC8005E-1259 (Apocalypse) or XXX (Ragnarok) module](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#pci-ppc-with-apocalypse-or-ragnarok-module)
 
 There are more PCI cards that can be used but I don’t have them and therefore these are not discussed.
 * NEC USB
@@ -90,7 +90,7 @@ Card needs DMA memory so you also need a Voodoo3 or S3ViRGE card installed.
 
 Uses: 
 * openpci.libary
-* and everything in TheTree that’s marked with AHI_SBLive!
+* and everything in [The Tree](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/Example-of-your-filesystem#the-tree) that’s marked with AHI_SBLive!
 
 Please note! Not all SoundBlaster Live! cards work.
 You have the best chance if the card has a CREATIVE EMU10K1 chip.
