@@ -59,7 +59,7 @@ If you have Z3-IO cards you want to disable caching.
 
 Open the OpenPCI archive and copy openpci.library into LIBS:
 
-Picasso96 
+### Picasso96 
 Install Picasso96 software. Version 2.1b Is recommended but people had also success with rev E too.
 
 Select Cybervision 64/3D as the graphics card. This for both a Voodoo3 or Permedia2 card.
