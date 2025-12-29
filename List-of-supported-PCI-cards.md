@@ -1,15 +1,12 @@
-1
-How to setup your Prometheus PCI Bridge with Firestorm firmware.
-This is bit of documentation for how to setup your Prometheus PCI bridge with the prometheus.library and different supported PCI cards.
-The main goal is to be able to use a Voodoo3 or Radeon and PCI-PPC card for Warp3D and/or WarpOS software.
 The cards that are used for this documentation are:
--Voodoo3 3000
--Radeon 9200/9250
--S3ViRGE/DX 86C375
--Realtek RTL8139 NIC
--Realtek RTL8029 NIC
--SoundBlaster LIVE! CT4780
--PCI PPC carrier with PrPMC8005E-1259 (Apocalypse) module
+* Voodoo3 3000
+* Radeon 9200/9250
+* S3ViRGE/DX 86C375
+* Realtek RTL8139 NIC
+* Realtek RTL8029 NIC
+* SoundBlaster LIVE! CT4780
+* PCI PPC carrier with PrPMC8005E-1259 (Apocalypse) module
+
 There are more PCI cards that can be used but I don’t have them and therefore these are not discussed.
 -NEC USB
 -Permedia2
