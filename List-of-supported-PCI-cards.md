@@ -98,9 +98,10 @@ You have the best chance if the card has a CREATIVE EMU10K1 chip.
 ### PCI-PPC with Apocalypse or Ragnarok module
 
 Used for:
-* Voodoo3 or Radeon necessary
 * WarpOS and Warp3D with Voodoo3
 * WarpOS with Radeon
+
+Voodoo3 or Radeon configured as P96 RTG card and working is a requirement for PPC to work
 
 Uses: 
 * powerpc.library
@@ -128,8 +129,6 @@ DO NOT USE Prometheus drivers that are in older P96 versions.
 
 DO NOT USE the Voodoo, Radeon or S3ViRGE driver that are in newer P96 versions.
 
-All the drivers that are used are in the Prometheus_Drivers.lha archive.
-For convenience in the TheTree.lha archive are all files in the correct locations and drawers. You can extract it to the RAM drive and then copy the files you need.
 Best is to start with a clean AmigaOS 3.9 or 3.2.x install.
 
 You will also need:
