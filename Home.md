@@ -137,10 +137,6 @@ It appears the Prometheus Firebird has issues with the Killer K1 and M1 boards:
 
 I have tried in the past and the PPC started up. I could play some WOS/PPC games but others would crash the amiga.
 
-
-
-
-
 ## References
 
 Basic Guide on Setting up a Prometheus (Firebird) Daughterboard on A3000 and A4000 now here on Amibay - https://www.amibay.com/threads/basic-guide-on-setting-up-a-prometheus-firebird-daughterboard-on-a3000-and-a4000-now-here-on-amibay.2446084/
