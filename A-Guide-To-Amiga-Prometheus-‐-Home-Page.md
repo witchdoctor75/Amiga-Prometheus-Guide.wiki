@@ -1,5 +1,9 @@
 # A Guide To Amiga Prometheus
 
+## List of supported PCI cards
+
+First please look at the section [List of Supported PCI cards](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards) for info on the cards that have been found to be working with Prometheus. The list is not exhaustive and more cards might be added in the future.
+
 ## The setup I used for this guide
 
 * Amiga A4000 Rev B
