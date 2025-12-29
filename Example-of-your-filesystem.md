@@ -1,6 +1,6 @@
-The Tree
+# The Tree
 
-In TheTree you find where all the files are located, version and what they used for.
+In this section you find where all the files are located, version and what they used for.
 
 Workbench\
 │\
