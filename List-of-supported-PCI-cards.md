@@ -8,7 +8,7 @@
 * [Realtek RTL8139 NIC](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#rtl8139-nic)
 * [Realtek RTL8029 NIC](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#rtl8029-nic)
 * [SoundBlaster Live! CT478](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#soundblaster-live-ct4780)
-* [PCI PPC carrier with PrPMC8005E-1259 (Apocalypse) or XXX (Ragnarok) module](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#pci-ppc-with-apocalypse-or-ragnarok-module)
+* [PCI PPC carrier with PrPMC8005E-1259 (Apocalypse) or PrPMC8150-4371 (Ragnarok) module](https://github.com/witchdoctor75/Amiga-Prometheus-Guide/wiki/List-of-supported-PCI-cards/#pci-ppc-with-apocalypse-or-ragnarok-module)
 
 There are more PCI cards that can be used but I don’t have them and therefore these are not discussed.
 * NEC USB
