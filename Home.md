@@ -66,13 +66,13 @@ Select Cybervision 64/3D as the graphics card. This for both a Voodoo3 or Permed
 
 Unarchive the Prmlibs.lha file and copy over the Voodoo.chip and Prometheus.card files to LIBS:Picasso96. Copy over the Prometheus.library to LIBS:
 
-In Devs:Monitors rename the Cybervision Monitor file to Prometheus. Then Right click the Icon and add to the “Tool Types” the following: DMAsize=2048k. Also change the boardtype option from “Cybervision” to “Prometheus”.
+In Devs:Monitors rename the Cybervision Monitor file to Prometheus. Then Right click the Icon and add to the `Tool Types` the following: `DMAsize=2048k`. Also change the boardtype option from `Cybervision` to `Prometheus`.
 
 Restart the Amiga.
 
 In Prefs P96Prefs or Picasso96 mode setup and attach the Prometheus Card (Voodoo3 card) and then setup and test your Graphics modes. Once happy Save and reboot.
 
-In Prefs:ScreenMode pick the Prometheus Graphics mode you want. You should now have a working RTG graphics Workbench.
+In `Prefs:ScreenMode` pick the Prometheus Graphics mode you want. You should now have a working RTG graphics Workbench.
 
 ### Prometheus support
 
@@ -81,8 +81,8 @@ Install PrmScan and execute it from the CLI in order to enumerate the PCI cards 
 ### SonnetLibrary
 
 Create `LIBS:PPC directory`
-Unarchive the SonnetLibs and from libs_175beta copy its content into LIBS:PPC
-Then copy StartPPC and getinfo from `C:` to `SYS:C` and make sure that you tick “Script” in its properties
+Unarchive the SonnetLibs and from `libs_175beta` copy its content into `LIBS:PPC`
+Then copy StartPPC and getinfo from `C:` to `SYS:C` and make sure that you tick `Script `in its properties
 
 If you have a Ragnarok you can copy the executables of tools750fx into `SYS:C` also. These tools allow you to get more info from your Ragnarok and also set its clock speed in case you want to under/over clock it.
 
@@ -108,7 +108,7 @@ Networking
 3. In Prefs:Env-Archive/OpenPci copy over the file openpci_8139_0.config. You can edit this file to set up the speed of the Network card connection. 0 = Auto. 4 = 100MB Full Duplex. I’ve used the setting “4”. You can also use “0” but I have been reading that it can slow the system down.
 
 4. Add the interface accordingly for your TCP Stack. Specifically for the AmiTCP:
-go to AMITCP:db/interfaces and add the following line:
+go to `AMITCP:db/interfaces` and add the following line:
 `8139   DEVS:Networks/openpci_8139.device unit=0`
 
 
@@ -125,7 +125,7 @@ TBD
 
 ## Known issues:
 
-On power up of the Amiga workbench if you get “Card_init: No memory for DMA” then check the Prometheus monitor file has the DMAsize=2048k (the k on the end is not a typo, has to be included in the line).
+On power up of the Amiga workbench if you get `Card_init: No memory for DMA` then check the Prometheus monitor file has the DMAsize=2048k (the k on the end is not a typo, has to be included in the line).
 
 
 ### PPC cards and Firebird:
