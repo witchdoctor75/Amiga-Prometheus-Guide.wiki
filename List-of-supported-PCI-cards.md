@@ -61,7 +61,8 @@ Does not work with Picasso96 V2.x.
 ### RTL8139 NIC
 
 Used for:
-Network
+* Network
+
 Card needs DMA memory so you also need a Voodoo3 or S3ViRGE card installed.
 
 Uses: 
