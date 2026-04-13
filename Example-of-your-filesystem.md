@@ -6,14 +6,14 @@ Workbench\
 │\
 ├───C\
 │ AddAudioModes 6.3 (09/20/2005) AHI_SBLive!\
-│ DMAList 1.2 (10/06/200) shows amount of DMA memory\
+│ DMAList 1.2 (10/06/2002) shows amount of DMA memory\
 │ GetInfo shows info about the PCI-PPC card\
 │ InitPPC initializes the PCI-PPC card\
 │ PrmScan 1.7 (01/05/2020) shows info about PCI cards in the Prometheus\
 │ StartPPC starts the PCI-PPC card\
 │\
 ├───Devs\
-│ │ ahi.device 6.7 (01/10/200) AHI_SBLive!\
+│ │ ahi.device 6.7 (01/10/2006) AHI_SBLive!\
 │ │ Picasso96Settings P96 screen mode settings\
 │ │\
 │ ├───AHI\
